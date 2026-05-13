@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Navigation editor temp files
+.idea/navEditor.xml
+
+# Asset wizard temp files
+.idea/assetWizardSettings.xml
+
+# Cached files
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+
+# Native build files
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# APK / Bundle outputs
+*.apk
+*.aab
+
+# Logs
+*.log
